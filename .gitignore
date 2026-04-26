@@ -7,3 +7,4 @@ env/
 .vscode/
 .idea/
 market_data.txt
+market_data.json
